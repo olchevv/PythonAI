@@ -31,9 +31,9 @@ class ResponseModel(BaseModel):
 def hello() -> ResponseModel:# so the function is expecting fromat like responsemodel object has {message : str type}
     return ResponseModel(message = "Hello everyone")
 
-# uvicorn lesson_67_68:app --host 127.0.0.1 --port 8000
-@app.get("/hello_endpoint")
-def hello() -> ResponseModel:# so the function is expecting fromat like responsemodel object has {message : str type}
-    return ResponseModel(message = "Hello everyone from server 2")
+# # uvicorn lesson_67_68:app --host 127.0.0.1 --port 8000
+# @app.get("/hello_endpoint")
+# def hello() -> ResponseModel:# so the function is expecting fromat like responsemodel object has {message : str type}
+#     return ResponseModel(message = "Hello everyone from server 2")
 # uvicorn lesson_67_68:app --host 127.0.0.1 --port 8001
 
