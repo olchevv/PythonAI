@@ -30,4 +30,8 @@
 # cd folder
 # cd ..  # повернутись в попередню папку
 
+
 print("Version from NEWBRANCH")
+
+print("Version from MAIN")
+

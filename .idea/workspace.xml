@@ -5,6 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6a799d4c-c2a0-4d49-a0ea-302132da562f" name="Changes" comment="lesson_67_68_1">
+<<<<<<< HEAD
       <change beforePath="$PROJECT_DIR$/docker_env/.env" beforeDir="false" afterPath="$PROJECT_DIR$/docker_env/.env" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/docker_env/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/docker_env/Dockerfile" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/docker_env/application.py" beforeDir="false" afterPath="$PROJECT_DIR$/docker_env/application.py" afterDir="false" />
@@ -17,6 +18,9 @@
       <change beforePath="$PROJECT_DIR$/practice_69_70/.dockerignore" beforeDir="false" afterPath="$PROJECT_DIR$/practice_69_70/.dockerignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/practice_69_70/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/practice_69_70/Dockerfile" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/practice_69_70/main_.py" beforeDir="false" afterPath="$PROJECT_DIR$/practice_69_70/main_.py" afterDir="false" />
+=======
+      <change beforePath="$PROJECT_DIR$/lesson.py" beforeDir="false" afterPath="$PROJECT_DIR$/lesson.py" afterDir="false" />
+>>>>>>> main
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -76,7 +80,11 @@
     "RunOnceActivity.git.unshallow": "true",
     "SHELLCHECK.PATH": "C:\\Users\\rio\\AppData\\Roaming\\JetBrains\\PyCharm2025.3\\plugins\\Shell Script\\shellcheck.exe",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+<<<<<<< HEAD
     "git-widget-placeholder": "newbranch",
+=======
+    "git-widget-placeholder": "main",
+>>>>>>> main
     "junie.onboarding.icon.badge.shown": "true",
     "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
     "to.speed.mode.migration.done": "true"
