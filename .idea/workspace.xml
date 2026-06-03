@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6a799d4c-c2a0-4d49-a0ea-302132da562f" name="Changes" comment="lesson_67_68_1">
+      <change beforePath="$PROJECT_DIR$/docker_env/.env" beforeDir="false" afterPath="$PROJECT_DIR$/docker_env/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker_env/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/docker_env/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker_env/application.py" beforeDir="false" afterPath="$PROJECT_DIR$/docker_env/application.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker_env/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/docker_env/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker_env/practice.py" beforeDir="false" afterPath="$PROJECT_DIR$/docker_env/practice.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker_settings/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/docker_settings/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker_settings/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/docker_settings/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker_settings/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/docker_settings/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lesson.py" beforeDir="false" afterPath="$PROJECT_DIR$/lesson.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/practice_69_70/.dockerignore" beforeDir="false" afterPath="$PROJECT_DIR$/practice_69_70/.dockerignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/practice_69_70/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/practice_69_70/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/practice_69_70/main_.py" beforeDir="false" afterPath="$PROJECT_DIR$/practice_69_70/main_.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dockerfile" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;olchevv&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/olchevv/PythonAI.git&quot;,
+    &quot;accountId&quot;: &quot;6000935b-c848-4d0a-8eca-6460802dacbc&quot;
+  }
+}</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="ProjectErrors" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3ClgitWDGUFJUv2hKGLXcNCvvky" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.lesson_65_66.executor": "Run",
+    "Python.lesson_67_68.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.main_.executor": "Run",
+    "Python.practice.executor": "Run",
+    "Python.settings.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHELLCHECK.PATH": "C:\\Users\\rio\\AppData\\Roaming\\JetBrains\\PyCharm2025.3\\plugins\\Shell Script\\shellcheck.exe",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "newbranch",
+    "junie.onboarding.icon.badge.shown": "true",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\rio\PycharmProjects\PythonAI\docker_settings" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-0978a7220b69-9867c7d4c0a4-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.28294.336" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6a799d4c-c2a0-4d49-a0ea-302132da562f" name="Changes" comment="" />
+      <created>1776965701070</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1776965701070</updated>
+    </task>
+    <task id="LOCAL-00001" summary="lesson_65_66_1">
+      <option name="closed" value="true" />
+      <created>1777569853242</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1777569853242</updated>
+    </task>
+    <task id="LOCAL-00002" summary="lesson_65_66_1">
+      <option name="closed" value="true" />
+      <created>1777569870110</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1777569870110</updated>
+    </task>
+    <task id="LOCAL-00003" summary="lesson_67_68_1">
+      <option name="closed" value="true" />
+      <created>1778003255201</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1778003255201</updated>
+    </task>
+    <task id="LOCAL-00004" summary="lesson_67_68_1">
+      <option name="closed" value="true" />
+      <created>1778003906992</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1778003906992</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="lesson_65_66_1" />
+    <MESSAGE value="lesson_67_68_1" />
+    <option name="LAST_COMMIT_MESSAGE" value="lesson_67_68_1" />
+  </component>
+</project>

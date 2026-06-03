@@ -29,3 +29,5 @@
 # перейти в папку
 # cd folder
 # cd ..  # повернутись в попередню папку
+
+print("Version from NEWBRANCH")

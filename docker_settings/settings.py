@@ -8,7 +8,7 @@ class Settings(BaseSettings):
     email: str | None = None
 
     model_config = SettingsConfigDict(
-        env_file=".env",
+        env_file="../docker_env/.env",
         env_file_encoding = "utf-8",
     )
 
