@@ -68,4 +68,5 @@ def main():
             case "4":
                 load_results()
 
+print("Let's play against the computer")
 main()
