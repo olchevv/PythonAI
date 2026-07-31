@@ -47,5 +47,5 @@ bus1.board_passenger(passenger1)
 bus1.board_passenger(passenger2)
 
 for passenger in bus1.passengers:
-    print(passenger.destination)
+    print(passenger.name)
 
